@@ -43,7 +43,7 @@ const Page = () => {
             <Heading as="h2" variant="page-title">
               afkdev8
             </Heading>
-            <p>Programmer and student in Germany</p>
+            <p>IT Security Professional</p>
           </Box>
           <Box
             flexShrink={0}
@@ -69,7 +69,7 @@ const Page = () => {
             Work
           </Heading>
           <Paragraph>
-            I work as a developer at&nbsp;
+            I work in IT security at&nbsp;
             <Link
               as={NextLink}
               href="https://nesto-software.de"
@@ -78,15 +78,16 @@ const Page = () => {
             >
               Nesto Software <ExternalLinkIcon />
             </Link>
-            . I do various tasks like IoT development, software development,
-            data engineering and most recently penetration testing.
-            <br />
-            There are no examples I can share on this page, but you can check
-            out my other works on the &quot;Works&quot; page. Just click on
-            &quot;My portfolio&quot; below or &quot;Works&quot; in the menu.
-            There you can find projects like my special QR code generator,
-            browser add-ons and an Android app that was created during a
-            hackathon. One of my most significant works has been with&nbsp;
+            . I started working at Nesto as a developer where I worked on
+            various tasks like IoT development, software development, data
+            engineering and penetration testing. I&#39;ve recently transitioned
+            into a role focused strictly on IT security.
+            <br />I can&#39;t share my current work, but you can check out my
+            other works on the &quot;Works&quot; page. Just click on &quot;My
+            portfolio&quot; below or &quot;Works&quot; in the menu. There you
+            can find projects like my special QR code generator, browser add-ons
+            and an Android app that was created during a hackathon. One of my
+            most significant works has been with&nbsp;
             <Link
               as={NextLink}
               href="https://saeki.ch/"
