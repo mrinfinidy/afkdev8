@@ -45,7 +45,6 @@
     "@types/three": "^0.139.0",
     "eslint": "^8.57.1",
     "prettier": "^2.6.2",
-    "ts-migrate": "^0.1.35",
     "typescript": "^6.0.2"
   }
 }
