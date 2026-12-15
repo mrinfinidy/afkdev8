@@ -214,14 +214,14 @@ const Page = () => {
               </Link>
             </ListItem>
             <ListItem>
-              <Link href="mailto:afkdev8@gmail.com">
+              <Link href="mailto:mail@afkdev8.com">
                 <Button
                   variant="ghost"
                   colorScheme="teal"
                   leftIcon={<IoMail />}
                   _focus={{ boxShadow: "none" }}
                 >
-                  afkdev8@gmail.com
+                  mail@afkdev8.com
                 </Button>
               </Link>
             </ListItem>
